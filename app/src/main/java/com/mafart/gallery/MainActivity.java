@@ -8,7 +8,6 @@ import android.database.Cursor;
 import android.graphics.Bitmap;
 import android.net.Uri;
 import android.os.Build;
-import android.os.Bundle;
 import android.provider.MediaStore;
 import android.util.LruCache;
 import android.util.Size;
@@ -46,8 +45,8 @@ public class MainActivity extends Activity {
         b.setLayoutParams(new LinearLayout.LayoutParams(0, -2, 1)); return b;
     }
 
-    @Override protected void onCreate(Bundle st) {
-        super.onCreate(st);
+    @Override protected void onCreate(Bundle s) {
+        super.onCreate(s);
         sp = getSharedPreferences("m", 0);
         LinearLayout root = new LinearLayout(this); root.setOrientation(1);
         title = new TextView(this); title.setTextSize(22); title.setPadding(32, 40, 32, 16);
