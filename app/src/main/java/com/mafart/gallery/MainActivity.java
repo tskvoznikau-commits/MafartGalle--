@@ -46,8 +46,8 @@ public class MainActivity extends Activity {
         b.setLayoutParams(new LinearLayout.LayoutParams(0, -2, 1)); return b;
     }
 
-    @Override protected void onCreate(Bundle s) {
-        super.onCreate(s);
+    @Override protected void onCreate(Bundle st) {
+        super.onCreate(st);
         sp = getSharedPreferences("m", 0);
         LinearLayout root = new LinearLayout(this); root.setOrientation(1);
         title = new TextView(this); title.setTextSize(22); title.setPadding(32, 40, 32, 16);
